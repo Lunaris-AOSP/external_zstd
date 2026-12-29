@@ -57,6 +57,7 @@ cc_defaults {
 cc_library {
     name: "libzstd",
     defaults: ["zstd_defaults"],
+    cflags: ["-O3"],
     min_sdk_version: "apex_inherit",
     apex_available: [
         "//apex_available:platform",
